@@ -1,0 +1,10 @@
+.cursor/mcp.json
+*.pdf
+*.html
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+_build/
+dist/

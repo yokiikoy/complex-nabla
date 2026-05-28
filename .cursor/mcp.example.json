@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cn-filesystem": {
+      "command": "bash",
+      "args": ["${workspaceFolder}/scripts/mcp/filesystem.sh"]
+    },
+    "cn-git": {
+      "command": "bash",
+      "args": ["${workspaceFolder}/scripts/mcp/git.sh"]
+    },
+    "cn-ripgrep": {
+      "command": "bash",
+      "args": ["${workspaceFolder}/scripts/mcp/ripgrep.sh"]
+    }
+  }
+}

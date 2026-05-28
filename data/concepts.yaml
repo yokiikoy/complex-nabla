@@ -1,0 +1,72 @@
+concepts:
+  - id: dz
+    term: dz
+    definition: "R^2 の変位を複素数として読む複素値1-form。行列表記では (1 i)。"
+    first_chapter: 4
+    status: draft
+
+  - id: dbarz
+    term: "d\\bar z"
+    definition: "共役座標方向の複素値1-form。行列表記では (1 -i)。"
+    first_chapter: 4
+    status: draft
+
+  - id: partial
+    term: "\\partial"
+    definition: "外微分 d の dz 側の成分。\\partial f = f_z dz。"
+    first_chapter: 5
+    status: draft
+
+  - id: dbar
+    term: "\\bar\\partial"
+    definition: "外微分 d の d\\bar z 側の成分。正則性ではこれがゼロになる。"
+    first_chapter: 5
+    status: draft
+
+  - id: holomorphic
+    term: "正則"
+    definition: "df の d\\bar z 成分が消えること。すなわち \\bar\\partial f=0。"
+    first_chapter: 6
+    status: draft
+
+  - id: non_holomorphic
+    term: "非正則"
+    definition: "\\bar\\partial f \\neq 0。内部ソース項として Cauchy-Green 公式に現れる。"
+    first_chapter: 7
+    status: draft
+
+  - id: complex_1form
+    term: "複素値1-form"
+    definition: "値が複素数をとる一次形式。本書では f dz の形で線積分する。"
+    first_chapter: 8
+    status: draft
+
+  - id: measuring_device
+    term: "測定器"
+    definition: "親書『ナブラ解体新書』に倣い、1-form をベクトルを測る横ベクトルとして読む比喩。"
+    first_chapter: 4
+    status: draft
+
+  - id: cauchy_kernel
+    term: "Cauchy核"
+    definition: "(2\\pi i)^{-1} dz/(z-a)。正則関数の境界値から内部を再現する核。"
+    first_chapter: 13
+    status: draft
+
+  - id: residue
+    term: "留数"
+    definition: "特異点まわりの dz/(z-a) の係数。閉路積分を有限次元データに圧縮する。"
+    first_chapter: 12
+    status: draft
+
+  - id: complex_structure
+    term: "複素構造"
+    definition: "J^2=-I となる線形写像 J。2次元実ベクトル空間に複素数の積を与える。"
+    first_chapter: 3
+    status: draft
+
+  - id: interior_source
+    term: "内部ソース"
+    definition: "非正則性 \\bar\\partial f が領域内部の二重積分項として現れること。"
+    first_chapter: 10
+    status: draft
