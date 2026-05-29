@@ -2,7 +2,7 @@
 
 [[project-notes/design-report|構想レポート]] · [[project-notes/operations|運用ガイド]] · [[README|← リポジトリ概要]] · [[TODO|TODO]]
 
-**日常の回し方:** [[project-notes/operations|operations]] · **設計:** [[project-notes/design-report|design-report]]
+**日常の回し方:** [[project-notes/operations|operations]] · **設計:** [[project-notes/concept|concept]]
 
 機械可読データ: `data/concepts.yaml`, `data/formulas.yaml`, `data/examples.yaml`, `data/standard-topics.yaml`
 
@@ -25,7 +25,8 @@ flowchart TB
     EXAM["examples-index.md"]
     COV["standard-complex-analysis-coverage.md"]
     MCP["mcp-plan.md"]
-    DESIGN["design-report.md"]
+    CONCEPT["concept.md"]
+    DESIGN["design-report.md (legacy)"]
     MCPST["mcp-status.md"]
     OPS["operations.md"]
   end

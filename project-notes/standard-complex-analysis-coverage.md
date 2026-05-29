@@ -1,50 +1,65 @@
-# Standard Complex Analysis Coverage
+# Standard Complex Analysis Coverage — 新12章対応
 
-[[project-notes/design-report|← 構想レポート]] · [[project-notes/index|索引]] · 代表例: [[project-notes/examples-index|examples-index]]
+[[project-notes/concept|← コンセプト]] · [[manuscript/README|原稿]]
 
-| Standard topic | Where it appears | Treatment style |
-|---|---|---|
-| Prologue (motivation) | 序章 | What complex analysis discards; \(\bar\partial f=0\) as answer |
-| \(\mathbb R^2\) 1-forms, Stokes | Chapter 1 | \(dx,dy\) measuring devices; nothing discarded yet |
-| Complex numbers | Chapter 2 | \(2\times2\) real matrix representation |
-| Complex vector spaces | Chapter 3 | \(J^2=-I\), complex linear maps, Hermitian preview |
-| \(dz,d\bar z\) | Chapter 4 | Complex-valued measuring devices |
-| Wirtinger derivatives | Chapter 5 | Splitting \(d=\partial+\bar\partial\) |
-| Cauchy-Riemann equations | Chapter 6 | \(DFJ=JDF\) and \(\bar\partial f=0\) |
-| Holomorphic functions | Chapter 6 | Vanishing of \(d\bar z\)-component |
-| Non-holomorphic functions | Chapter 7 and 10 | Return of discarded \(\bar\partial f\) |
-| Complex line integrals | Chapter 8 | Integral of complex-valued 1-form \(f dz\) |
-| Cauchy theorem | Chapter 9 | Stokes for closed \(f dz\) |
-| Cauchy-Green formula | Chapter 10 | Non-holomorphic correction term |
-| \(dz/z\) | Chapter 11 | Closed but not exact 1-form |
-| Laurent series | Chapter 12 | Expansion of singular 1-forms |
-| Isolated singularities | Chapter 12 | Removable, pole, essential |
-| Residue theorem | Chapter 12 | Coefficient of \(dz/(z-a)\) |
-| Cauchy integral formula | Chapter 13 | Cauchy kernel |
-| Taylor series | Chapter 13 | Consequence of Cauchy kernel |
-| Identity theorem | Chapter 13 | Rigidity of holomorphic functions |
-| Maximum principle | Chapter 13 | Consequence / optional section |
-| Liouville theorem | Chapter 13 | Consequence / optional section |
-| Fundamental theorem of algebra | Chapter 13 | Consequence / optional section |
-| Conformal maps | Chapter 14 or 17 | Pointwise complex multiplication |
-| Physical applications | Chapters 14 and 15 | Holomorphic vs non-holomorphic physics |
-| Logarithm and branches | Chapter 16 | Local primitive, global obstruction |
-| Riemann sphere | Chapter 17 | Add infinity |
-| Möbius transformations | Chapter 17 | Global conformal maps |
-| Quaternions / geometric algebra | Chapter 18 | Outside complex analysis |
+標準的な一変数複素解析項目と、**新12章**での位置づけ。SCV 項目は第二部以降。
 
-## 部構成
+---
 
-| 部 | 章 |
+## 一変数（第一部 ch1–6）
+
+| 標準項目 | 章 |
 |---|---|
-| 序章 | [[manuscript/ch00-prologue]] |
-| 第I部 行列表示の複素値微分形式 | 1–5 |
-| 第II部 正則性とは何を捨てることか | 6–10 |
-| 第III部 穴・留数・Cauchy核 | 11–13 |
-| 第IV部 正則な物理・正則でない物理・その先 | 14–18 |
+| 複素数・共役・行列表示 | 1 |
+| $dz,d\bar z$ | 1 |
+| $\partial,\bar\partial$, Wirtinger | 1–2 |
+| Cauchy-Riemann | 2 |
+| 正則性 | 2 |
+| 複素線積分 | 3 |
+| $d(f\,dz)$ | 3 |
+| Cauchy 積分定理 | 4 |
+| 原始関数・経路独立 | 4 |
+| $dz/z$, $\log z$ 枝 | 5 |
+| Laurent・孤立特異点 | 5 |
+| 留数定理 | 5 |
+| Cauchy 積分公式 | 6 |
+| Taylor 展開 | 6 |
+| 一致定理・最大値・Liouville | 6 |
 
-## See also
+機械可読: `data/standard-topics.yaml`
 
-- [[project-notes/design-report|design-report]]
-- [[project-notes/examples-index|examples-index]]
-- [[manuscript/README|manuscript]]
+---
+
+## 多変数（第二部 ch7–10）
+
+| 項目 | 章 |
+|---|---|
+| $\mathbb C^n$, $dz_k,d\bar z_k$ | 7 |
+| $(p,q)$-form, $\Omega^{p,q}$ | 8 |
+| $\partial,\bar\partial$ on forms | 8 |
+| 多変数正則, $\bar\partial f=0$ | 9 |
+| $\bar\partial u=g$ | 9 |
+| 特異集合・留数の変質 | 10 |
+| Hartogs（名前） | 10 |
+
+---
+
+## 応用・発展（第三部 ch11–12）
+
+| 項目 | 章 |
+|---|---|
+| 2D ポテンシャル流・静電 | 11 |
+| Cauchy-Green | 11 |
+| Green 関数・PDE | 11–12 |
+| Fourier・複素内積・Hilbert | 12 |
+| 幾何代数 $I=e_1e_2$ | 12 |
+
+---
+
+## 本編 $\mathbb R^2$ 微分形式
+
+第1章冒頭で短く接続。詳細は親書『ナブラ解体新書』。
+
+## 旧18章 coverage
+
+`archive/old-draft-before-scv-pivot/project-notes/standard-complex-analysis-coverage.md`

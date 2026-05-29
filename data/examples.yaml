@@ -1,140 +1,69 @@
+# Examples — new 12-chapter structure
+
 examples:
-  - id: prologue_motivation
-    chapter: 0
-    title: "Cauchy / residue formulas as motivation"
-    description: "Ask why boundary determines interior"
-    function: null
-    status: draft
-
-  - id: ch01_stokes
+  - id: ch01_dz_row_vector
     chapter: 1
-    title: "omega=P dx+Q dy on a domain"
-    description: "Stokes without discarding any 1-form component"
-    function: null
-    status: draft
+    title: "dz = (1 i)"
+    status: outline
 
-  - id: ch02_matrix
+  - id: ch02_holomorphic_vs_not
     chapter: 2
-    title: "a+bi as 2x2 real matrix"
-    description: "Multiplication as rotation and scaling"
-    function: "a+bi"
-    status: draft
+    title: "z vs |z|^2"
+    status: outline
 
-  - id: ch03_J
+  - id: ch03_fdz_closed
     chapter: 3
-    title: "Complex structure J"
-    description: "J^2=-I on R^2n"
-    function: null
-    status: draft
+    title: "d(z dz) = 0"
+    status: outline
 
-  - id: ch04_dz_vector
+  - id: ch04_cauchy_circle
     chapter: 4
-    title: "dz, d\\bar z on a displacement vector"
-    description: "v=(3,4)^T gives dz(v)=3+4i, d\\bar z(v)=3-4i"
-    function: null
-    status: draft
+    title: "oint z^n dz on unit circle"
+    status: outline
 
-  - id: ch05_holomorphic_z
+  - id: ch05_dz_over_z
     chapter: 5
-    title: "f(z)=z"
-    description: "f_z=1, f_{\\bar z}=0"
-    function: "z"
-    status: draft
+    title: "oint dz/z = 2 pi i"
+    status: outline
 
-  - id: ch05_antiholomorphic_zbar
+  - id: ch05_residue_rational
     chapter: 5
-    title: "f(z)=\\bar z"
-    description: "f_z=0, f_{\\bar z}=1"
-    function: "\\bar z"
-    status: draft
+    title: "(z^2+1)/(z(z-1))"
+    status: outline
 
-  - id: ch05_modulus_squared
-    chapter: 5
-    title: "f(z)=|z|^2=z\\bar z"
-    description: "f_z=\\bar z, f_{\\bar z}=z"
-    function: "z\\bar z"
-    status: draft
+  - id: ch06_cauchy_z_squared
+    chapter: 6
+    title: "Cauchy formula for z^2"
+    status: outline
 
-  - id: ch07_maximal_nonholomorphic
+  - id: ch07_c2_df
     chapter: 7
-    title: "Maximally anti-holomorphic \\bar z"
-    description: "Prototype of discarded \\bar\\partial f returning"
-    function: "\\bar z"
-    status: draft
+    title: "df on C^2"
+    status: todo
 
-  - id: ch08_z_dz_expand
+  - id: ch08_pq_form_example
     chapter: 8
-    title: "Expand z dz into real 1-forms"
-    description: "z dz = (x+iy)(dx+i dy)"
-    function: "z"
-    status: draft
+    title: "dz_1 wedge dbar z_2"
+    status: todo
 
-  - id: ch10_dbarz_dz_interior
+  - id: ch10_singular_locus
     chapter: 10
-    title: "d(\\bar z dz) nonzero interior"
-    description: "Cauchy-Green interior term for f=\\bar z"
-    function: "\\bar z"
-    status: draft
+    title: "1/z_1 integral"
+    status: todo
 
-  - id: ch11_dz_over_z_circle
+  - id: ch11_uniform_flow
     chapter: 11
-    title: "Integral of dz/z on |z|=1"
-    description: "dz/z = d log r + i d theta"
-    function: "1/z"
-    status: draft
+    title: "Uniform flow F=Uz"
+    status: outline
 
-  - id: ch12_residue_simple_pole
+  - id: ch11_cauchy_green
+    chapter: 11
+    title: "|z|^2 Cauchy-Green"
+    status: outline
+
+  - id: ch12_clifford_i
     chapter: 12
-    title: "dz/(z-a)"
-    description: "Unit residue at simple pole"
-    function: "1/(z-a)"
-    status: draft
+    title: "I = e1 e2"
+    status: outline
 
-  - id: ch12_residue_rational
-    chapter: 12
-    title: "(z^2+1)/(z(z-1)) dz"
-    description: "Partial fractions and residue sum"
-    function: "(z^2+1)/(z(z-1))"
-    status: draft
-
-  - id: ch13_cauchy_z_squared
-    chapter: 13
-    title: "Cauchy formula for f(z)=z^2 on a circle"
-    description: "Verify boundary integral reproduces interior value"
-    function: "z^2"
-    status: draft
-
-  - id: ch14_uniform_flow
-    chapter: 14
-    title: "Uniform flow"
-    description: "Holomorphic complex potential example"
-    function: null
-    status: draft
-
-  - id: ch15_poisson
-    chapter: 15
-    title: "Poisson equation / \\bar\\partial f=g"
-    description: "Non-holomorphic physics with interior source"
-    function: null
-    status: draft
-
-  - id: ch16_log_branch
-    chapter: 16
-    title: "log z = log r + i theta"
-    description: "Branch cut: theta jumps by 2 pi after one turn"
-    function: "\\log z"
-    status: draft
-
-  - id: ch17_inversion
-    chapter: 17
-    title: "w=1/z, dz=-w^{-2} dw"
-    description: "Map to Riemann sphere chart"
-    function: "1/z"
-    status: draft
-
-  - id: ch18_clifford_i
-    chapter: 18
-    title: "I=e_1 e_2, I^2=-1"
-    description: "Complex unit from geometric algebra"
-    function: null
-    status: draft
+# Legacy: archive/old-draft-before-scv-pivot/data/examples.yaml

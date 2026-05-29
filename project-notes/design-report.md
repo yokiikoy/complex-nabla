@@ -1,8 +1,10 @@
 # 複素解析編 構想レポート
 
-[[project-notes/index|← 索引]] · [[README|リポジトリ]] · [[project-notes/operations|運用ガイド]]
+> **⚠️ 2026 SCV ピボット:** 本ファイルは **旧18章構成** の設計文書である。  
+> **現行 canonical:** [[project-notes/concept|concept.md]]  
+> 本文・旧稿: `archive/old-draft-before-scv-pivot/project-notes/design-report.md`（同一内容のスナップショット）
 
-**『ナブラ解体新書 副読本 — 複素解析編』の設計 canonical 文書。** 章構成・ペイン・標準項目対応の根拠はすべてここ。
+[[project-notes/index|← 索引]] · [[README|リポジトリ]] · [[project-notes/concept|新コンセプト]]
 
 ---
 

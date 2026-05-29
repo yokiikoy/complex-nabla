@@ -1,0 +1,55 @@
+formulas:
+  - id: dz_row
+    formula: "dz = dx + i dy = (1 i)"
+    chapter: 4
+    risk: "complex-valued row vector"
+
+  - id: dbarz_row
+    formula: "d\\bar z = dx - i dy = (1 -i)"
+    chapter: 4
+    risk: "sign pairing with dz"
+
+  - id: wirtinger
+    formula: "f_z = (1/2)(f_x - i f_y), f_{\\bar z} = (1/2)(f_x + i f_y)"
+    chapter: 5
+    risk: "literature sign flip"
+
+  - id: d_split
+    formula: "d = \\partial + \\bar\\partial"
+    chapter: 5
+    risk: "partial symbol overload"
+
+  - id: area_form
+    formula: "d\\bar z \\wedge dz = 2i dx \\wedge dy"
+    chapter: 5
+    risk: "wedge order sign"
+
+  - id: d_fdz
+    formula: "d(f dz) = \\bar\\partial f \\wedge dz"
+    chapter: 8
+    risk: "sign convention"
+
+  - id: cauchy_green
+    formula: "f(a) = (1/2\\pi i) \\oint f/(z-a) dz - (1/\\pi) \\iint f_{\\bar z}/(z-a) dx dy"
+    chapter: 10
+    risk: "orientation and -1/pi coefficient"
+
+  - id: dz_over_z
+    formula: "dz/z = d log r + i d theta"
+    chapter: 11
+    risk: "global multi-valued theta"
+
+  - id: residue_def
+    formula: "Res_{z=a} = coeff of dz/(z-a)"
+    chapter: 12
+    risk: "notation for principal part"
+
+  - id: cauchy_kernel
+    formula: "K_a(z) = (1/2\\pi i) dz/(z-a)"
+    chapter: 13
+    risk: "2 pi i placement"
+
+  - id: cauchy_riemann
+    formula: "\\bar\\partial f = 0"
+    chapter: 6
+    risk: "equivalent to CR equations under chosen convention"

@@ -1,46 +1,66 @@
 # ナブラ解体新書 副読本 — 複素解析編
 
-[[project-notes/index|ノート索引・依存関係図]] · [[TODO|TODO]] · [[manuscript/README|原稿]]
+[[project-notes/concept|コンセプト]] · [[project-notes/index|ノート索引]] · [[TODO|TODO]] · [[manuscript/README|原稿]]
 
-『ナブラ解体新書 —— 行列表示の微分形式によるベクトル解析の抜け道 ——』の派生プロジェクト。複素解析を、親書と同じ「測定器＝複素値1-form」の視点で再構成する副読本の原稿管理用リポジトリ。
+『ナブラ解体新書』派生。**一変数複素解析を微分形式で読み直し、多変数複素解析（SCV）への文法的橋を架ける**副読本。
 
-**設計 canonical:** [[project-notes/design-report|構想レポート（design-report）]]
+---
 
-## 構成
+## 新しい中心ペイン
+
+> 物理数学では一変数複素解析で止まりがち。SCV 専門書は急に高度になる。  
+> 本書は、本編読者がすでに持つ微分形式で、その**中間の谷**を埋める。
+
+詳細: [[project-notes/concept|concept.md]]
+
+---
+
+## 三部構成 · 12章
+
+| 部 | 章 | 内容 |
+|---|---|---|
+| **第一部** 一変数複素解析 | 1–6 | $dz$, 正則, $f\,dz$, Cauchy, 留数, Cauchy核 |
+| **第二部** 多変数複素解析 | 7–10 | $\mathbb C^n$, $(p,q)$-form, $\bar\partial$-問題, 直観の限界 |
+| **第三部** 応用・発展 | 11–12 | 物理, Cauchy-Green, Fourier, 内積, $i$ の正体 |
+
+原稿: [[manuscript/README|manuscript/]]
+
+---
+
+## 本書の立場
+
+- **標準的一変数複素解析の代替ではない。** 多変数化への**橋**である。
+- 主語: 行列表示された**複素値微分形式**
+- 記号: [[project-notes/sign-conventions|sign-conventions]]（一変数 locked）
+
+---
+
+## 本編との関係
+
+本編（$\mathbb R^3$, $dx,dy,dz$, 外微分, Maxwell）→ 本書（$\mathbb C$, $dz,d\bar z$ → $\mathbb C^n$, $(p,q)$-form）
+
+---
+
+## 旧18章案について
+
+2026-05 SCV ピボット以前の18章ドラフトは削除せず退避:
+
+- **ディレクトリ:** `archive/old-draft-before-scv-pivot/`
+- **Git ブランチ:** `backup-before-scv-pivot`
+
+---
+
+## リポジトリ構成
 
 ```
-manuscript/       原稿（章ファイル）
-project-notes/    符号規約・表記方針・物理解釈のガードレール
-data/             用語・公式・例・標準項目の機械可読インデックス
-scripts/          表記揺れ・LaTeX・プレビュービルド用チェックスクリプト
+manuscript/       新12章原稿（骨格）
+archive/          旧18章稿・旧 project-notes スナップショット
+project-notes/    concept, pain-chain, 符号規約, …
+data/             YAML インデックス
+scripts/          チェック・プレビュー
 ```
 
-## ノートの読み方（Obsidian 風リンク）
-
-Markdown ノートは `[[パス/ファイル名|表示名]]` で相互リンクしている。Obsidian では本リポジトリ直下を Vault として開くとグラフビューで関係が見える。
-
-| 入口 | 内容 |
-|---|---|
-| [[project-notes/design-report]] | **構想レポート**（章立て・中心ペイン・部構成） |
-| [[project-notes/operations]] | **日々の回し方**（執筆フロー・章の足し方・チェック） |
-| [[project-notes/index]] | 依存関係の Mermaid 図つき索引 |
-| [[project-notes/mcp-status]] | **MCP 現状**（有効サーバー・セットアップ） |
-
-## Pre-writing accuracy checks
-
-Before drafting chapters, this repository maintains several notes:
-
-- [[project-notes/sign-conventions|sign-conventions]]
-- [[project-notes/physical-interpretation-guardrails|physical-interpretation-guardrails]]
-- [[project-notes/cauchy-green-check|cauchy-green-check]]
-- [[project-notes/standard-complex-analysis-coverage|standard-complex-analysis-coverage]]
-- [[project-notes/examples-index|examples-index]]
-- [[project-notes/formula-index|formula-index]]
-- [[project-notes/notation-policy|notation-policy]]
-
-These files are intended to prevent sign errors, overstatements, and loss of standard complex-analysis coverage.
-
-## チェックスクリプト
+## チェック
 
 ```bash
 python3 scripts/check_terms.py
@@ -49,8 +69,6 @@ python3 scripts/check_latex_delimiters.py
 python3 scripts/list_chapters.py
 bash scripts/build_preview.sh
 ```
-
-詳細は [[scripts/README|scripts/README]] を参照。
 
 ## ライセンス
 

@@ -1,168 +1,52 @@
-standard_topics:
-  - id: prologue
-    topic: "Prologue — what complex analysis discards"
-    chapter: 0
-    treatment: "Beautiful formulas first; answer via bar partial f=0"
-    status: planned
+# Standard topics — new 12-chapter structure (SCV pivot)
 
-  - id: r2_differential_forms
-    topic: "R^2 differential forms"
+parts:
+  - id: part1
+    title: "第一部 一変数複素解析"
+    chapters: [1, 2, 3, 4, 5, 6]
+  - id: part2
+    title: "第二部 多変数複素解析"
+    chapters: [7, 8, 9, 10]
+  - id: part3
+    title: "第三部 具体例・応用・発展"
+    chapters: [11, 12]
+
+topics:
+  - id: complex_numbers_dz
     chapter: 1
-    treatment: "dx, dy measuring devices; Stokes; nothing discarded yet"
-    status: planned
-
-  - id: complex_numbers
-    topic: "Complex numbers"
+    title: "複素数と dz"
+  - id: holomorphicity
     chapter: 2
-    treatment: "2x2 real matrix representation"
-    status: planned
-
-  - id: complex_vector_spaces
-    topic: "Complex vector spaces"
+    title: "正則性"
+  - id: complex_integration
     chapter: 3
-    treatment: "J^2=-I, complex linear maps"
-    status: planned
-
-  - id: dz_dbarz
-    topic: "dz, d\\bar z"
-    chapter: 4
-    treatment: "Complex-valued measuring devices"
-    status: planned
-
-  - id: wirtinger
-    topic: "Wirtinger derivatives"
-    chapter: 5
-    treatment: "Splitting d=\\partial+\\bar\\partial"
-    status: planned
-
-  - id: cauchy_riemann
-    topic: "Cauchy-Riemann equations"
-    chapter: 6
-    treatment: "Component form of DFJ=JDF and \\bar\\partial f=0"
-    status: planned
-
-  - id: holomorphic
-    topic: "Holomorphic functions"
-    chapter: 6
-    treatment: "Vanishing of d\\bar z-component"
-    status: planned
-
-  - id: non_holomorphic
-    topic: "Non-holomorphic functions"
-    chapter: 7
-    treatment: "Return of discarded \\bar\\partial f"
-    status: planned
-
-  - id: complex_line_integrals
-    topic: "Complex line integrals"
-    chapter: 8
-    treatment: "Integral of complex-valued 1-form f dz"
-    status: planned
-
+    title: "複素積分 f dz"
   - id: cauchy_theorem
-    topic: "Cauchy theorem"
+    chapter: 4
+    title: "Cauchy 定理"
+  - id: residues
+    chapter: 5
+    title: "穴と留数"
+  - id: cauchy_kernel
+    chapter: 6
+    title: "Cauchy 核"
+  - id: multivariable_complexification
+    chapter: 7
+    title: "多変数化"
+  - id: pq_forms
+    chapter: 8
+    title: "(p,q)-form"
+  - id: scv_holomorphicity
     chapter: 9
-    treatment: "Stokes for closed f dz"
-    status: planned
-
-  - id: cauchy_green
-    topic: "Cauchy-Green formula"
+    title: "多変数正則性"
+  - id: intuition_breaks
     chapter: 10
-    treatment: "Non-holomorphic correction term"
-    status: planned
-
-  - id: dz_over_z
-    topic: "dz/z"
+    title: "一変数直観の限界"
+  - id: holomorphic_physics
     chapter: 11
-    treatment: "Closed but not exact 1-form"
-    status: planned
-
-  - id: laurent_series
-    topic: "Laurent series"
+    title: "正則・非正則物理"
+  - id: beyond_analysis
     chapter: 12
-    treatment: "Expansion of singular 1-forms"
-    status: planned
+    title: "Fourier・内積・i"
 
-  - id: isolated_singularities
-    topic: "Isolated singularities"
-    chapter: 12
-    treatment: "Removable, pole, essential"
-    status: planned
-
-  - id: residue_theorem
-    topic: "Residue theorem"
-    chapter: 12
-    treatment: "Coefficient of dz/(z-a)"
-    status: planned
-
-  - id: cauchy_integral_formula
-    topic: "Cauchy integral formula"
-    chapter: 13
-    treatment: "Cauchy kernel"
-    status: planned
-
-  - id: taylor_series
-    topic: "Taylor series"
-    chapter: 13
-    treatment: "Consequence of Cauchy kernel"
-    status: planned
-
-  - id: identity_theorem
-    topic: "Identity theorem"
-    chapter: 13
-    treatment: "Rigidity of holomorphic functions"
-    status: planned
-
-  - id: maximum_principle
-    topic: "Maximum principle"
-    chapter: 13
-    treatment: "Consequence / optional section"
-    status: planned
-
-  - id: liouville
-    topic: "Liouville theorem"
-    chapter: 13
-    treatment: "Consequence / optional section"
-    status: planned
-
-  - id: fta
-    topic: "Fundamental theorem of algebra"
-    chapter: 13
-    treatment: "Consequence / optional section"
-    status: planned
-
-  - id: conformal_maps
-    topic: "Conformal maps"
-    chapter: 14
-    treatment: "Pointwise complex multiplication"
-    status: planned
-
-  - id: physical_applications
-    topic: "Physical applications"
-    chapter: 14
-    treatment: "Holomorphic vs non-holomorphic physics"
-    status: planned
-
-  - id: logarithm_branches
-    topic: "Logarithm and branches"
-    chapter: 16
-    treatment: "Local primitive, global obstruction"
-    status: planned
-
-  - id: riemann_sphere
-    topic: "Riemann sphere"
-    chapter: 17
-    treatment: "Add infinity"
-    status: planned
-
-  - id: mobius
-    topic: "Möbius transformations"
-    chapter: 17
-    treatment: "Global conformal maps"
-    status: planned
-
-  - id: quaternions_ga
-    topic: "Quaternions / geometric algebra"
-    chapter: 18
-    treatment: "Outside complex analysis"
-    status: planned
+# Legacy 18-chapter index: archive/old-draft-before-scv-pivot/data/standard-topics.yaml
